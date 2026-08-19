@@ -1,0 +1,6 @@
+{
+  "name": "Quantum Sniper Forex & Gold Engine",
+  "description": "Ultra-precision zero-lag Forex and Gold (EUR/USD, XAU/USD) indicator and automated trading signal terminal with early reversal warning radar and 1H/4H execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
